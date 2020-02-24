@@ -16,8 +16,8 @@ I am giving you full marks for the structure of this program even though there a
 You have not followed the principle of **separation of concerns** and your code is not re-usable because of it.
 For example if I ask you to refactor this program so that it has a web page interface or as a windows form you will have to delete half the code in the DistanceConverter class as it is the user interface and is firmly tied to a console interface. Please look at the link from my website
 [Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
-
 <br/>
+
 Another key job skill is **test driven development** or unit testing.  In this a test class is written first, then the actual class that is being tested.  The test class would be in another project (which can be in the same solution) so that there is a clean separation of code that is there solely for testing purposes, and code that is there for the user to use.
 
 This example was simple enough so that only the two methods that do the conversion should be in the Converter class, and the rest should be in the test method in the main program.  If you want to have an interface class that puts up a menu, asks the user to choose and then does a conversion that would be even better.
