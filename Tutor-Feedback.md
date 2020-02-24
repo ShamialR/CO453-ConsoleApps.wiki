@@ -9,3 +9,7 @@ For example if I ask you to refactor this program so that it has a web page inte
 <br/>
 Another key job skill is **test driven development** or unit testing.  In this a test class is written first, then the actual class that is being tested.  The test class would be in another project (which can be in the same solution) so that there is a clean separation of code that is there solely for testing purposes, and code that is there for the user to use.
 
+This example was simple enough so that only the two methods that do the conversion should be in the Converter class, and the rest should be in the test method in the main program.  If you want to have an interface class that puts up a menu, asks the user to choose and then does a conversion that would be even better.
+
+However I am aware that you have not been taught test driven development or architectural principles, but please in future try to split user interface from the simple operations of the target class otherwise I will reduce your marks.
+
