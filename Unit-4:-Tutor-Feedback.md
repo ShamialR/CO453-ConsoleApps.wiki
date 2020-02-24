@@ -38,6 +38,10 @@
 | Poor Structure  | 0  | 4.0  | No separation of UI  |
 | Code Not Working  | 0  | 4.0  | Code works fully  |
 
+# General Comments
+
+Your code on the whole is very readable with good layout, but you must be careful over following the Microsoft Naming convention.  You could try for a better separation between the test code, the user interface and the class with the main functionality.  You should also make more use of general purpose input/output methods and avoid repeated code.
+
 I am giving you full marks for the structure of this program (Task 4.1) even though there are a number of ways that this program should be improved. I am impressed that you understand coding sufficiently to re-structure it, but you have not structured it in the best way.  What is in the handout is not a good guide to best practice.
 <br/>
 
