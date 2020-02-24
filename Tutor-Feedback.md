@@ -1,1 +1,11 @@
 # Task 4.1 Distance Converter
+I am giving you full marks for this program even though there are a number of ways that this program should be improved. I am impressed that you understand coding sufficiently to re-structure it, but you have not structured it in the best way.  What is in the handout is not a good guide to best practice.
+<br/>
+
+You have not followed the principle of **separation of concerns** and your code is not re-usable because of it.
+For example if I ask you to refactor this program so that it has a web page interface or as a windows form you will have to delete half the code in the DistanceConverter class as it is the user interface and is firmly tied to a console interface. Please look at the link from my website
+[Architectural Principles](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)
+
+<br/>
+Another key job skill is **test driven development** or unit testing.  In this a test class is written first, then the actual class that is being tested.  The test class would be in another project (which can be in the same solution) so that there is a clean separation of code that is there solely for testing purposes, and code that is there for the user to use.
+
