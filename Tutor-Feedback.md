@@ -8,7 +8,7 @@
 | Poor Structure  | 0  | 2.5  | See comments below  |
 | Code Not Working  | 0  | 2.5  | Code works fully  |
 
-You need to change some names to get full marks.  Please select a name, right click and use the rename menu option as that refactors the name wherever it occurs.  No abbreviations please, unless very commonly accepted.  Private attributes and parameters should use camel case (start with small letter.  You have till the deadline to change this.
+You need to change some names to get full marks.  Please select a name, right click and use the rename menu option as that refactors the name wherever it occurs.  No abbreviations please, unless very commonly accepted.  Private attributes and parameters should use camel case (start with small letter.  You have till the deadline to change this.  ** DistanceConverterBoth ** is too long, as when referenced it will be DistanceConverter.DistanceConverterBoth(), also it does not start with a verb.  All methods should start with a verb.
 
 I am giving you full marks for the structure of this program even though there are a number of ways that this program should be improved. I am impressed that you understand coding sufficiently to re-structure it, but you have not structured it in the best way.  What is in the handout is not a good guide to best practice.
 <br/>
