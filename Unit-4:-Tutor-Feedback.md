@@ -28,6 +28,16 @@
 | Poor Structure  | 0  | 4.0  | No separation of UI  |
 | Code Not Working  | 0  | 4.0  | Code works fully  |
 
+# Task 4.4 BMI Calculator
+| Reason| Deductions| Mark| Comment |
+|---|:-:|:-:|:-:
+| Documentation  |  -1.0 |  4.0 | Documentation missing |
+| Block Comments  |  0 |  4.0 | Good commenting |
+| Poor Names  | 0  | 4.0   |  Good Naming |
+| Poor Layout  | 0  | 4.0  | Excellent Layout  |
+| Poor Structure  | 0  | 4.0  | No separation of UI  |
+| Code Not Working  | 0  | 4.0  | Code works fully  |
+
 I am giving you full marks for the structure of this program (Task 4.1) even though there are a number of ways that this program should be improved. I am impressed that you understand coding sufficiently to re-structure it, but you have not structured it in the best way.  What is in the handout is not a good guide to best practice.
 <br/>
 
