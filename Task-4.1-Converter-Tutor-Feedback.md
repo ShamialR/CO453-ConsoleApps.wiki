@@ -3,12 +3,12 @@
 |---|:-:|:-:|:-:
 | Documentation  |  0 |  5.0 | Not Needed |
 | Block Comments  |  0 |  5.0 | Good commenting |
-| Poor Names  | -2.5  | 2.5   | MTF, FTM, Num, private attributes and parameters start with small letter  |
-| Poor Layout  | 0  | 2.5  | Excellent Layout  |
-| Poor Structure  | 0  | 2.5  | See comments below  |
-| Code Not Working  | 0  | 2.5  | Code works fully  |
+| Poor Names  | -1.0  | 4.0   |  5 parameters of local variables start with capital letter. |
+| Poor Layout  | 0  | 4.0  | Excellent Layout  |
+| Poor Structure  | 0  | 4.0  | See comments below  |
+| Code Not Working  | 0  | 4.0  | Code works fully  |
 
-You need to change some names to get full marks.  Please select a name, right click and use the rename menu option as that refactors the name wherever it occurs.  No abbreviations please, unless very commonly accepted.  Private attributes and parameters should use camel case (start with small letter.  You have till the deadline to change this.  **DistanceConverterBoth** is too long, as when referenced it will be DistanceConverter.DistanceConverterBoth(), also it does not start with a verb.  All methods should start with a verb.
+You need to change some names to get full marks.  Please select a name, right click and use the rename menu option as that refactors the name wherever it occurs.  No abbreviations please, unless very commonly accepted.  Private attributes and parameters should use camel case (start with small letter.  You have till the deadline to change this.  **Converter()** is not a verb, as when referenced it will be DistanceConverter.Converter().  All methods should start with a verb.
 
 I am giving you full marks for the structure of this program even though there are a number of ways that this program should be improved. I am impressed that you understand coding sufficiently to re-structure it, but you have not structured it in the best way.  What is in the handout is not a good guide to best practice.
 <br/>
