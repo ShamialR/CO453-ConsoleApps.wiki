@@ -1,4 +1,13 @@
 # Task 4.1 Distance Converter
+| Reason| Deductions| Mark| Comment |
+|---|:-:|:-:|:-:
+| Documentation  |  0 |  5.0 | Not Needed |
+| Block Comments  |  0 |  5.0 | Good commenting |
+| Poor Names  | -2.5  | 2.5   | MTF, FTM,   |
+| Poor Layout  | 0  | 2.5  | Excellent Layout  |
+| Poor Structure  | 0  | 2.5  | See comments below  |
+| Code Not Working  | 0  | 2.5  | Code works fully  |
+
 I am giving you full marks for this program even though there are a number of ways that this program should be improved. I am impressed that you understand coding sufficiently to re-structure it, but you have not structured it in the best way.  What is in the handout is not a good guide to best practice.
 <br/>
 
