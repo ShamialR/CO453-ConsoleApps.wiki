@@ -63,3 +63,4 @@ This program allows users to book a room at a motel, with the limit of people al
 ![image](https://user-images.githubusercontent.com/58303547/75281391-2232ee80-5807-11ea-9944-9e16cb3fab9a.png)
 ![image](https://user-images.githubusercontent.com/58303547/75281438-3545be80-5807-11ea-88f5-ab729c1fca41.png)
 ### Success Evaluation
+This program can run a Rock Paper Scissors game which the user can play against the computer. The user will first enter their names, then choose rock paper or scissors, depending on what the user chooses you can win or lose against the computer, you get 1 point for a draw and 2 for a win, the same is for the computer and the first to 20 points wins. However currently you can only enter rock, paper or scissors, if you enter anything else the program will crash, uppercase or lowercase doesn't matter though.
