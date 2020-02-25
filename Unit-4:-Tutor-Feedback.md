@@ -11,7 +11,7 @@
 # Task 4.2 Book
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
-| Documentation  |  -1.0 |  4.0 | Not Needed |
+| Documentation  |  -1.0 |  4.0 | No Screen Shots and Evaluation |
 | Block Comments  |  0 |  4.0 | Good commenting |
 | Poor Names  | 0  | 4.0   |  Good Naming |
 | Poor Layout  | 0  | 4.0  | Excellent Layout  |
@@ -21,7 +21,7 @@
 # Task 4.3 Book Constructor
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
-| Documentation  |  -1.0 |  4.0 | Screen shots missing |
+| Documentation  |  -1.0 |  4.0 | No Screen Shots and Evaluation |
 | Block Comments  |  0 |  4.0 | Good commenting |
 | Poor Names  | 0  | 4.0   |  Good Naming |
 | Poor Layout  | 0  | 4.0  | Excellent Layout  |
