@@ -29,18 +29,22 @@ The program can take users names and their scores and display it in a list along
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75279967-7b4d5300-5804-11ea-8cfb-36f6c9d1b189.png)
 ### Success Evaluation
+This program can let users choose their favourite songs out of a list, then vote for them, and finally display how many votes each song had gotten.
 
 ## Task 5.4 - Sorting
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75280267-0a5a6b00-5805-11ea-8320-39dca5daed75.png)
 ![image](https://user-images.githubusercontent.com/58303547/75280320-1d6d3b00-5805-11ea-8cc4-4b7a3cd99463.png)
 ### Success Evaluation
+This program can allow the user to manually enter an assortment of numbers, these numbers can't be decimal places, and if a word is entered it will crash.
+Currently, there is no method to sort names alphabetically.
 
 ## Task 5.5 - Traffic Sorting
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75280639-b8feab80-5805-11ea-805b-2e1a01c87099.png)
 ![image](https://user-images.githubusercontent.com/58303547/75280709-e0ee0f00-5805-11ea-8521-7b928cec39c5.png)
 ### Success Evaluation
+This program can, using the number of traffic within that hour, calculate the percentage of traffic that passed through in that hour, showing the user which hour had the most traffic after a day of entering traffic count per hour. If you don't enter a number at the moment the program will crash, and the program currently shows percentages to around 14 decimal places, which is way too much and should be capped.
 
 ##Task 5.6 - Bates Motel
 ### Screen Shots
@@ -49,6 +53,7 @@ The program can take users names and their scores and display it in a list along
 ![image](https://user-images.githubusercontent.com/58303547/75281079-8a350500-5806-11ea-8f88-1914259091e2.png)
 ![image](https://user-images.githubusercontent.com/58303547/75281116-97ea8a80-5806-11ea-9887-4ff529a9fce2.png)
 ### Success Evaluation
+This program allows users to book a room at a motel, with the limit of people allowed per room being 4 and it is impossible to double book. You can also see the number of guests currently in every room from 1 to 20. The user can also vacate a single room so that more people can book it or empty the whole motel. There is also management information which shows how many rooms are currently booked, how many guests are in the whole hotel and the number of available rooms. This is constantly updated when new people book a room or when the room is vacated. However, this program will also crash if a number isn't entered when choosing a room or number of guests to book or vacate.
 
 ##Project - Rock Paper Scissors
 ### Screen Shots
