@@ -18,4 +18,5 @@
 | Code Not Working  | 0  | 3.0  | Code works fully  |
 # Comments
 MAX_SCORE is a constant (12) and represents the maximum number of scores.  However there might also have been a maximum and minimum score in this example.  Therefore MAXN_SCORES is a clearer less ambiguous name.
-It is good practice allways to indicate public versus private classes, methods and attributes
+
+It is good practice always to indicate public versus private classes, methods and attributes
