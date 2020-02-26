@@ -1,7 +1,7 @@
 ## Task 4.4 - BMI
 
 ### Description
-
+This program will ask the user to enter either imperial or metric measurements, and then let the user enter their height and weight to calculate their BMI.
 ### Use Case Diagram
 
 ### Screen Shots
