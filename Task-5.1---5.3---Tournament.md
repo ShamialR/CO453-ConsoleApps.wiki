@@ -7,7 +7,8 @@ This program makes a list, using data entered by the user, of what each person s
 Not Needed
 
 ### Class Diagram
-Not Needed
+![image](https://user-images.githubusercontent.com/58303547/75380706-6be70c00-58cf-11ea-9562-72dfe8389438.png)
+
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75279722-011cce80-5804-11ea-9991-8d7df059c4a2.png)
