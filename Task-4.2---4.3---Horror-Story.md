@@ -1,6 +1,7 @@
 ## Task 4.2 + 4.3 - Horror Story
 
 ### Description
+This class will, using preset details or details entered manually by the user, write a short horror story.
 
 ### Use Case Diagram
 
