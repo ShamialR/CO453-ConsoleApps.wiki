@@ -4,6 +4,7 @@
 This program will sort numbers or words entered by the user, it will sort numbers from lowest to highest and sort words alphabetically.
 
 ### Use Case Diagram
+![image](https://user-images.githubusercontent.com/58303547/75382954-61c70c80-58d3-11ea-8ea7-85b6b17638b1.png)
 
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75381396-94bbd100-58d0-11ea-930f-6ab9da5aca43.png)
