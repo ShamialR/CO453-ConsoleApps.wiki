@@ -1,8 +1,11 @@
 ## Task 5.6 - Bates Motel
 
 ### Description
+This program allows users to book a room in Bates Motel using a menu where you can book a room, vacate one room, vacate all rooms, see all rooms and see management information of the motel depending on what the user enters. The motel has a total of 20 rooms and each room has a maximum capacity of four.
 
 ### Use Case Diagram
+
+### Class Diagram
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75280900-30ccd600-5806-11ea-8373-4eedab7e2526.png)
