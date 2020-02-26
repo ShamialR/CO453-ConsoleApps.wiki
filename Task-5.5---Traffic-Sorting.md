@@ -1,8 +1,11 @@
 ## Task 5.5 - Traffic Sorting
 
 ### Description
+This program shows a list of the hour of the day, how many cars passed in that hour, what percentage of the total day's cars that hour equals to, the total amount of traffic and the hour that has the most traffic using data entered by the user
 
 ### Use Case Diagram
+
+### Class Diagram
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75280639-b8feab80-5805-11ea-805b-2e1a01c87099.png)
