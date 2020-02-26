@@ -5,7 +5,10 @@
 ### Use Case Diagram
 
 ### Screen Shots
+![image](https://user-images.githubusercontent.com/58303547/75278820-7b4c5380-5802-11ea-8d00-39639df97efe.png)
+![image](https://user-images.githubusercontent.com/58303547/75278850-87381580-5802-11ea-8425-da3de83a7927.png)
 
 ### Testing
 
 ### Success Evaluation
+The program can write a story based on whatever is selected, be it default or manual, you can enter either letters or numbers
