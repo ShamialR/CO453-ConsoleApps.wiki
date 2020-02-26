@@ -5,7 +5,10 @@
 ### Use Case Diagram
 
 ### Screen Shots
+![image](https://user-images.githubusercontent.com/58303547/75279077-e007ae00-5802-11ea-8b0b-fa0974185dd6.png)
+![image](https://user-images.githubusercontent.com/58303547/75279175-0d545c00-5803-11ea-8d3a-2a394527dc98.png)
 
 ### Testing
 
 ### Success Evaluation
+The program can calculate BMI using Imperial or metric, depending on what the user chooses, it can also display decimal places as it is a double, but may display too many as it isn't limited. It will also crash if the user enters anything other than digits.
