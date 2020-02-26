@@ -2,7 +2,10 @@
 
 ### Description
 This program will ask the user to enter either imperial or metric measurements, and then let the user enter their height and weight to calculate their BMI.
+
 ### Use Case Diagram
+
+### Class Diagram
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75279077-e007ae00-5802-11ea-8b0b-fa0974185dd6.png)
