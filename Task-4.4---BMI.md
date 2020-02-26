@@ -6,6 +6,7 @@ This program will ask the user to enter either imperial or metric measurements, 
 ### Use Case Diagram
 
 ### Class Diagram
+![image](https://user-images.githubusercontent.com/58303547/75379382-304b4280-58cd-11ea-98e1-cef937d748e0.png)
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75279077-e007ae00-5802-11ea-8b0b-fa0974185dd6.png)
