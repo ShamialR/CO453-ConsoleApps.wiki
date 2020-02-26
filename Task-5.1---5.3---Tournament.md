@@ -6,6 +6,9 @@ This program makes a list, using data entered by the user, of what each person s
 ### Use Case Diagram
 Not Needed
 
+### Class Diagram
+Not Needed
+
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75279722-011cce80-5804-11ea-9991-8d7df059c4a2.png)
 
