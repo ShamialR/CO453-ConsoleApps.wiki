@@ -3,6 +3,9 @@
 ### Description
 This program displays a menu where the user can select whether to convert feet to miles, miles to feet. It will prompt the user to enter the number of miles or feet and it will convert that to the number of feet or miles.
 
+### Class Diagram
+Not Needed
+
 ### Use Case Diagram
 Not Needed
 
