@@ -6,7 +6,6 @@ This class will, using preset details or details entered manually by the user, w
 ### Use Case Diagram
 
 ### Class Diagram
-Not Needed
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75278820-7b4c5380-5802-11ea-8d00-39639df97efe.png)
