@@ -6,6 +6,7 @@ This program allows users to book a room in Bates Motel using a menu where you c
 ### Use Case Diagram
 
 ### Class Diagram
+![image](https://user-images.githubusercontent.com/58303547/75381719-2aeff700-58d1-11ea-9ad9-201a07feba1b.png)
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75280900-30ccd600-5806-11ea-8373-4eedab7e2526.png)
