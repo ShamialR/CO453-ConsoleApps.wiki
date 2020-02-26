@@ -1,8 +1,11 @@
 ## Project - Rock Paper Scissors
 
 ### Description
+This program allows the user to play a rock paper scissors game against the computer, the computer will randomly pick between rock paper and scissors and the first to reach 20 points wins. Each win gets the user 2 points, draws get both the player and computer 1 point and a loss against the computer gives the computer 2 points.
 
 ### Use Case Diagram
+
+### Class Diagram
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75281267-e009ad00-5806-11ea-9d43-772b36ae52f2.png)
