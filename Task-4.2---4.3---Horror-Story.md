@@ -4,6 +4,7 @@
 This class will, using preset details or details entered manually by the user, write a short horror story.
 
 ### Use Case Diagram
+![image](https://user-images.githubusercontent.com/58303547/75382673-d5b4e500-58d2-11ea-871d-edb7dcac7f5e.png)
 
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75379230-f5490f00-58cc-11ea-9707-5f661b62f496.png)
