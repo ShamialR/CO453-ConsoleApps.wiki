@@ -6,6 +6,7 @@ This program will sort numbers or words entered by the user, it will sort number
 ### Use Case Diagram
 
 ### Class Diagram
+![image](https://user-images.githubusercontent.com/58303547/75381396-94bbd100-58d0-11ea-930f-6ab9da5aca43.png)
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75280267-0a5a6b00-5805-11ea-8320-39dca5daed75.png)
