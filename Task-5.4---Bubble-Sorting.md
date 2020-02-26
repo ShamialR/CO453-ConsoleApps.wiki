@@ -1,8 +1,11 @@
-## Task 5.4 - Sorting
+## Task 5.4 - Bubble Sorting
 
 ### Description
+This program will sort numbers or words entered by the user, it will sort numbers from lowest to highest and sort words alphabetically.
 
 ### Use Case Diagram
+
+### Class Diagram
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75280267-0a5a6b00-5805-11ea-8320-39dca5daed75.png)
