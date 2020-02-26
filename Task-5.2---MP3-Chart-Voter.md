@@ -3,9 +3,11 @@
 ### Description
 
 ### Use Case Diagram
+![image](https://user-images.githubusercontent.com/58303547/75279967-7b4d5300-5804-11ea-8cfb-36f6c9d1b189.png)
 
 ### Screen Shots
 
 ### Testing
 
 ### Success Evaluation
+This program can let users choose their favourite songs out of a list, then vote for them, and finally display how many votes each song had gotten.
