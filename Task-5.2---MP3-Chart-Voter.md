@@ -2,7 +2,11 @@
 
 ### Description
 This program will allow users to vote for their favourite song among a list of 10 songs and then display how many votes each of the 10 songs got at the end.
+
 ### Use Case Diagram
+Not Needed
+
+### Class Diagram
 Not Needed
 
 ### Screen Shots
