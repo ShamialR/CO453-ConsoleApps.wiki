@@ -6,6 +6,7 @@ This program allows the user to play a rock paper scissors game against the comp
 ### Use Case Diagram
 
 ### Class Diagram
+![image](https://user-images.githubusercontent.com/58303547/75381950-8f12bb00-58d1-11ea-9e33-ec59a8ef07f1.png)
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75281267-e009ad00-5806-11ea-9d43-772b36ae52f2.png)
