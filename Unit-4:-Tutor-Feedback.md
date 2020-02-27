@@ -31,7 +31,7 @@
 # Task 4.4 BMI Calculator (4.5)
 | Reason| Deductions| Comment |
 |---|:-:|:-:
-| Documentation  |  -0.5 |  Missing use case and Testing |
+| Documentation  |  -0.5 |  Missing use case and Testing incomplete|
 | Block Comments  |  0 | Good commenting |
 | Poor Names  | 0  |  Good Naming |
 | Poor Layout  | 0  |  Excellent Layout  |
