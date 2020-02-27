@@ -11,7 +11,7 @@
 # Task 4.2 Book
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
-| Documentation  |  -1.0 |  4.0 | No Screen Shots and Evaluation |
+| Documentation  |  -1.0 |  4.0 | Good  |
 | Block Comments  |  0 |  4.0 | Good commenting |
 | Poor Names  | 0  | 4.0   |  Good Naming |
 | Poor Layout  | 0  | 4.0  | Excellent Layout  |
