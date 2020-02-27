@@ -5,7 +5,8 @@ This class will, using preset details or details entered manually by the user, w
 
 ### Use Case Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75382673-d5b4e500-58d2-11ea-871d-edb7dcac7f5e.png)
-Choose Story Type: This method allows the user to choose between the default story or manual story.
+
+### Choose Story Type: This method allows the user to choose between the default story or manual story.
 Default: This is the default option which can be chosen in Choose Story Type, it will enter default data into the story.
 Manual: This option allows the user to manually enter data that will be a part of the story.
 Get Details: This is where the user enters the data if they choose to manually write the story by adding their own parts.
