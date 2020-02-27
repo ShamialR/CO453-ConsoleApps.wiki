@@ -17,8 +17,11 @@ This program will sort numbers or words entered by the user, it will sort number
 ![image](https://user-images.githubusercontent.com/58303547/75381396-94bbd100-58d0-11ea-930f-6ab9da5aca43.png)
 
 ### Screen Shots
+![image](https://user-images.githubusercontent.com/58303547/75470837-356dc780-5989-11ea-8987-42ed4bef8f57.png)
 ![image](https://user-images.githubusercontent.com/58303547/75280267-0a5a6b00-5805-11ea-8320-39dca5daed75.png)
 ![image](https://user-images.githubusercontent.com/58303547/75280320-1d6d3b00-5805-11ea-8cc4-4b7a3cd99463.png)
+![image](https://user-images.githubusercontent.com/58303547/75470421-8e892b80-5988-11ea-91cc-7147f4a5d255.png)
+![image](https://user-images.githubusercontent.com/58303547/75470689-f475b300-5988-11ea-9fa6-891f7d75491a.png)
 
 ### Testing
 
