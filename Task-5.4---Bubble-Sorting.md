@@ -6,6 +6,13 @@ This program will sort numbers or words entered by the user, it will sort number
 ### Use Case Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75382954-61c70c80-58d3-11ea-8ea7-85b6b17638b1.png)
 
+**Choose Sort Type**: This method lets the user choose if they want to sort numbers in order or sort words/names alphabetically.
+
+**Sort Numbers**: This will sort numbers in order of lowest to highest.
+
+**Sort Names**: This method will sort word/names alphabetically.
+
+**Get Details**: This will ask the user to enter the numbers or words they want to be sorted.
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75381396-94bbd100-58d0-11ea-930f-6ab9da5aca43.png)
 
