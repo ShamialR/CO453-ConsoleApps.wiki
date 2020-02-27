@@ -3,7 +3,7 @@
 |---|:-:|:-:|:-:
 | Documentation  |  0 |  5.0 | Good |
 | Block Comments  |  0 |  5.0 | Good commenting |
-| Poor Names  | -0.5  | 5.0   |  Excellent |
+| Poor Names  | 0  | 5.0   |  Excellent |
 | Poor Layout  | 0  | 5.0  | Excellent Layout  |
 | Poor Structure  | 0  | 5.0  | ok  |
 | Code Not Working  | 0  | 5.0  | Code works fully  |
