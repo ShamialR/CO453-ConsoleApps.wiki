@@ -23,12 +23,13 @@ This class will, using preset details or details entered manually by the user, w
 ![image](https://user-images.githubusercontent.com/58303547/75278850-87381580-5802-11ea-8425-da3de83a7927.png)
 
 ### Testing
-| Test            | Data        | Expected                                          | Actual                                            | Comments   |
-|-----------------|-------------|---------------------------------------------------|---------------------------------------------------|------------|
-| Get Details     | Name, Age   | Data Added to Story                               | Data Added to Story                               | Works Well |
-| Set Gender      | Male/Female | He/She pronoun in story                           | He/She pronoun in story                           | Works Well |
-| Write Chapter 1 | None        | Writes story based on data entered in Get Details | Writes story based on data entered in Get Details | Works Well |
-| Write Chapter 1 | None        | Writes story based on data entered in Get Details | Writes story based on data entered in Get Details | Works Well |
+| Test            | Data          | Expected                                          | Actual                                            | Comments   |
+|-----------------|---------------|---------------------------------------------------|---------------------------------------------------|------------|
+| Get Details     | Name, Age     | Data Added to Story                               | Data Added to Story                               | Works Well |
+| Get Details 2   | Weapon: Sword | Sword added to story                              | Sword added to story                              | Works well |
+| Set Gender      | Male/Female   | He/She pronoun in story                           | He/She pronoun in story                           | Works Well |
+| Write Chapter 1 | None          | Writes story based on data entered in Get Details | Writes story based on data entered in Get Details | Works Well |
+| Write Chapter 1 | None          | Writes story based on data entered in Get Details | Writes story based on data entered in Get Details | Works Well |
 
 ### Success Evaluation
 The program can write a story based on whatever is selected, be it default or manual, you can enter either letters or numbers
