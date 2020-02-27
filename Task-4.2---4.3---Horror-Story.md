@@ -15,7 +15,6 @@ This class will, using preset details or details entered manually by the user, w
 **Get Details**: This is where the user enters the data if they choose to manually write the story by adding their own parts.
 
 **Check Gender**: Depending on the gender they enter in Get Details it will change he/she's.
-
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75379230-f5490f00-58cc-11ea-9707-5f661b62f496.png)
 
