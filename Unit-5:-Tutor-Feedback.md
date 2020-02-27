@@ -1,12 +1,12 @@
-# Task 5.1 Tournament Scores
+# Task 5.1 Tournament Scores (5.0)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
-| Documentation  |  -1.0 |  4.0 | No Screen Shots |
-| Block Comments  |  0 |  4.0 | Good commenting |
-| Poor Names  | -0.5  | 3.5   |  MAX_SCORE |
-| Poor Layout  | 0  | 3.5  | Excellent Layout  |
-| Poor Structure  | 0  | 3.5  | ok  |
-| Code Not Working  | 0  | 3.5  | Code works fully  |
+| Documentation  |  0 |  5.0 | Good |
+| Block Comments  |  0 |  5.0 | Good commenting |
+| Poor Names  | -0.5  | 5.0   |  Excellent |
+| Poor Layout  | 0  | 5.0  | Excellent Layout  |
+| Poor Structure  | 0  | 5.0  | ok  |
+| Code Not Working  | 0  | 5.0  | Code works fully  |
 # Task 5.2 Song Chart
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
