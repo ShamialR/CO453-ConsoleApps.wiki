@@ -28,15 +28,15 @@
 | Poor Structure  | 0  | 5.0  | No separation of UI  |
 | Code Not Working  | 0  | 5.0  | Code works fully  |
 
-# Task 4.4 BMI Calculator
-| Reason| Deductions| Mark| Comment |
-|---|:-:|:-:|:-:
-| Documentation  |  -1.0 |  4.0 | Documentation missing |
-| Block Comments  |  0 |  4.0 | Good commenting |
-| Poor Names  | 0  | 4.0   |  Good Naming |
-| Poor Layout  | 0  | 4.0  | Excellent Layout  |
-| Poor Structure  | 0  | 4.0  | No separation of UI  |
-| Code Not Working  | 0  | 4.0  | Code works fully  |
+# Task 4.4 BMI Calculator (4.5)
+| Reason| Deductions| Comment |
+|---|:-:|:-:
+| Documentation  |  -0.5 |  Missing use case and Testing |
+| Block Comments  |  0 | Good commenting |
+| Poor Names  | 0  |  Good Naming |
+| Poor Layout  | 0  |  Excellent Layout  |
+| Poor Structure  | 0  | No separation of UI  |
+| Code Not Working  | 0  |  Code works fully  |
 
 # General Comments
 
