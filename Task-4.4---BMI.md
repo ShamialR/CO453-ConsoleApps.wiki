@@ -6,6 +6,14 @@ This program will ask the user to enter either imperial or metric measurements, 
 ### Use Case Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75382797-1876bd00-58d3-11ea-8db5-d70bb1c2caea.png)
 
+**Choose Measurement Type**: The method asks the user what measurement type they would like to use to calculate their BMI.
+
+**Convert to Metric**: This will convert the details entered by the user into Metric.
+
+**Convert to Imperial**: This will convert the details entered by the user into Imperial.
+
+**Get Details**: This method asks the user to enter their height and weight.
+
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75379382-304b4280-58cd-11ea-98e1-cef937d748e0.png)
 
