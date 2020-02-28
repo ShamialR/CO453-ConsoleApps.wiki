@@ -20,7 +20,8 @@ This class will, using preset details or details entered manually by the user, w
 
 ### Screen Shots
 ![image](https://user-images.githubusercontent.com/58303547/75278820-7b4c5380-5802-11ea-8d00-39639df97efe.png)
-![image](https://user-images.githubusercontent.com/58303547/75278850-87381580-5802-11ea-8425-da3de83a7927.png)
+![image](https://user-images.githubusercontent.com/58303547/75559301-1e87ad80-5a3b-11ea-9550-5f9a45f03231.png)
+![image](https://user-images.githubusercontent.com/58303547/75558769-39a5ed80-5a3a-11ea-9479-606fa49fe82d.png)
 
 ### Testing
 | Test            | Data          | Expected                                          | Actual                                            | Comments   |
