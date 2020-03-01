@@ -4,11 +4,9 @@
 This program shows a list of the hour of the day, how many cars passed in that hour, what percentage of the total day's cars that hour equals to, the total amount of traffic and the hour that has the most traffic using data entered by the user
 
 ### Use Case Diagram
-![image](https://user-images.githubusercontent.com/58303547/75626232-c6c57f80-5bbd-11ea-9e27-a25ae3382eec.png)
+![image](https://user-images.githubusercontent.com/58303547/75631411-96480a80-5bea-11ea-9273-f28546a973a7.png)
 
 **Get Traffic Count**: This will ask the user for the traffic count within the hour that is displayed.
-
-**Calculate Percentage**: This will work out the percentage using the data entered by the user.
 
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75381565-dba9c680-58d0-11ea-95c9-ef1594051f74.png)
