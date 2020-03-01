@@ -4,6 +4,23 @@
 This program allows users to book a room in Bates Motel using a menu where you can book a room, vacate one room, vacate all rooms, see all rooms and see management information of the motel depending on what the user enters. The motel has a total of 20 rooms and each room has a maximum capacity of four.
 
 ### Use Case Diagram
+![image](https://user-images.githubusercontent.com/58303547/75626976-0db67380-5bc4-11ea-8490-9e34da49bf2d.png)
+
+**Choose Motel Menu**: This displays a menu where the user can book a room, vacate one room, vacate all rooms, see all rooms and see management information of the motel
+
+**Book Room**: This method allows the user to book a room in the motel
+
+**Vacate One Room**: This allows the user to vacate a room
+
+**Show All Rooms**: This method shows all the rooms in  the motel and displays the number of people staying in each room
+
+**Vacate All Rooms**: This method allows the user to vacate all rooms
+
+**Management Information**: This displays information about the motel, including rooms currently booked, total number of guests and how many empty rooms there are
+
+**Get Room Number**: The user is asked to select a room to book or vacate
+
+**Get Number Of Guests**: The user is asked how many guests they want to book
 
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75381719-2aeff700-58d1-11ea-9ad9-201a07feba1b.png)
