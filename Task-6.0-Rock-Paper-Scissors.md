@@ -4,6 +4,11 @@
 This program allows the user to play a rock paper scissors game against the computer, the computer will randomly pick between rock paper and scissors and the first to reach 20 points wins. Each win gets the user 2 points, draws get both the player and computer 1 point and a loss against the computer gives the computer 2 points.
 
 ### Use Case Diagram
+![image](https://user-images.githubusercontent.com/58303547/75632757-5b989f00-5bf7-11ea-8792-3db05086a245.png)
+
+**Get Player Name**: This will ask the user to enter their name.
+
+**Get Rock, Paper or Scissors Choice**: This will allow the user to choose Rock, Paper or Scissors against the Computer
 
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75381950-8f12bb00-58d1-11ea-9e33-ec59a8ef07f1.png)
