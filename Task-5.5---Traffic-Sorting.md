@@ -7,6 +7,7 @@ This program shows a list of the hour of the day, how many cars passed in that h
 ![image](https://user-images.githubusercontent.com/58303547/75626232-c6c57f80-5bbd-11ea-9e27-a25ae3382eec.png)
 
 **Get Traffic Count**: This will ask the user for the traffic count within the hour that is displayed.
+**Calculate Percentage**: This will work out the percentage using the data entered by the user.
 
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/58303547/75381565-dba9c680-58d0-11ea-95c9-ef1594051f74.png)
