@@ -32,6 +32,15 @@ This program allows users to book a room in Bates Motel using a menu where you c
 ![image](https://user-images.githubusercontent.com/58303547/75281116-97ea8a80-5806-11ea-9887-4ff529a9fce2.png)
 
 ### Testing
+| Test                    | Data       | Expected                                                                     | Actual                                                                       | Comments   |
+|-------------------------|------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------|------------|
+| Book Room 1             | Guests: 3  | 3 Guests Booked Into Room 1                                                  | 3 Guests Booked Into Room 1                                                  | Works Well |
+| Book Room 1 again       | Guests: 3  | Sorry This room is already booked                                            | Sorry This room is already booked                                            | Works Well |
+| Book Room 2             | Guests: 6  | 3 Guests Booked Into Room 1                                                  | 3 Guests Booked Into Room 1                                                  | Works Well |
+| Vacate One Room         | Room No: 1 | Vacates Room Number 1                                                        | Vacates Room Number 1                                                        | Works Well |
+| Vacate All Rooms        | Vacate     | Vacates All Rooms                                                            | Vacates All Rooms                                                            | Works Well |
+| Display All Rooms       | Display    | Show How Many Guests In Each Room                                            | Show How Many Guests In Each Room                                            | Works Well |
+| Management  Information | Display    | Show rooms currently booked total number of guests and Amount of Empty Rooms | Show rooms currently booked total number of guests and Amount of Empty Rooms | Works Well |
 
 ### Success Evaluation
 This program allows users to book a room at a motel, with the limit of people allowed per room being 4 and it is impossible to double book. You can also see the number of guests currently in every room from 1 to 20. The user can also vacate a single room so that more people can book it or empty the whole motel. There is also management information which shows how many rooms are currently booked, how many guests are in the whole hotel and the number of available rooms. This is constantly updated when new people book a room or when the room is vacated. However, this program will also crash if a number isn't entered when choosing a room or number of guests to book or vacate.
