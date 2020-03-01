@@ -24,6 +24,12 @@ This program will sort numbers or words entered by the user, it will sort number
 ![image](https://user-images.githubusercontent.com/58303547/75470689-f475b300-5988-11ea-9fa6-891f7d75491a.png)
 
 ### Testing
+| Test         | Data | Expected                                                                 | Actual           | Comments   |
+|--------------|------|--------------------------------------------------------------------------|------------------|------------|
+| Sort Numbers | 1    | This will be displayed at the top As it's the smallest number            | Displayed First  | Works Well |
+| Sort Numbers | 2    | This will be displayed second As it is larger than 1                     | Displayed Second | Works Well |
+| Sort Names   | Alan | Will be at the top of the list as it is the only name that starts with A | Displayed First  | Works Well |
+| Sort Names   | Ben  | Will be second on the list as it  follows a name beginning with A        | Displayed Second | Works Well |
 
 ### Success Evaluation
 This program can allow the user to manually enter an assortment of numbers, these numbers can't be decimal places, and if a word is entered it will crash. Currently, there is no method to sort names alphabetically.
