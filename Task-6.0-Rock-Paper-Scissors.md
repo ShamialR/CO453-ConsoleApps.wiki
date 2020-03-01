@@ -21,6 +21,15 @@ This program allows the user to play a rock paper scissors game against the comp
 ![image](https://user-images.githubusercontent.com/58303547/75281438-3545be80-5807-11ea-88f5-ab729c1fca41.png)
 
 ### Testing
+| Test | Data                            | Expected                                           | Actual                                             | Comments   |
+|------|---------------------------------|----------------------------------------------------|----------------------------------------------------|------------|
+| Win  | Player = Rock, Comp = Scissors  | Player Picks Rock Comp picks Scissors Player Wins  | Player Picks Rock Comp picks Scissors Player Wins  | Works Well |
+| Win  | Player = Paper, Comp = Rock     | Player Picks Paper Comp picks Rock Player Wins     | Player Picks Paper Comp picks Rock Player Wins     | Works Well |
+| Win  | Player = Scissors, Comp = Paper | Player Picks Scissors Comp picks Paper Player Wins | Player Picks Scissors Comp picks Paper Player Wins | Works Well |
+| Lose | Comp = Rock, Player = Scissors  | Comp Picks Rock Player picks Scissors Comp Wins    | Comp Picks Rock Player picks Scissors Comp Wins    | Works Well |
+| Lose | Comp = Paper, Player= Rock      | Comp Picks Paper Player picks Rock Comp Wins       | Comp Picks Paper Player picks Rock Comp Wins       | Works Well |
+| Lose | Comp = Scissors, Player= Paper  | Comp Picks Scissors Player picks Paper Comp Wins   | Comp Picks Scissors Player picks Paper Comp Wins   | Works Well |
+| Draw | Player = Rock, Comp = Scissors  | Player Picks Rock Comp picks Rock DRAW             | Player Picks Rock Comp picks Rock DRAW             | Works Well |
 
 ### Success Evaluation
 This program can run a Rock Paper Scissors game which the user can play against the computer. The user will first enter their names, then choose rock paper or scissors, depending on what the user chooses you can win or lose against the computer, you get 1 point for a draw and 2 for a win, the same is for the computer and the first to 20 points wins. However currently you can only enter rock, paper or scissors, if you enter anything else the program will crash, uppercase or lowercase doesn't matter though.
