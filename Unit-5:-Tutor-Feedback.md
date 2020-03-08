@@ -33,3 +33,15 @@ Very good.
 | Code Not Working  | 0  | Code works fully  
 ## Comments
 Excellent, with good testing and your methods are separated.
+
+# Task 5.4 Bubble Sort (4.5)
+| Reason| Deductions| Comment |
+|---|:-:|---
+| Documentation  |  0.5 | poor use case diagram 
+| Block Comments  |  0 | Good commenting 
+| Poor Names  | 0  |   Good Naming 
+| Poor Layout  | 0  | Good  
+| Poor Structure  | 0  | Good  
+| Code Not Working  | 0  | Code works fully  
+## Comments
+Excellent, with good testing but your use case diagram does not match your code.
