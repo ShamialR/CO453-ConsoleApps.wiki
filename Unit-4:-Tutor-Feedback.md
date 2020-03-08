@@ -1,10 +1,10 @@
-# Task 4.1 Distance Converter (5.0)
+# Task 4.1 Distance Converter (4.4)
 | Reason| Deductions| Comment |
 |---|:-:|---
 | Documentation  |  0 | Good 
 | Block Comments  |  0 | Good commenting 
 | Poor Names  | 0  |   Good Naming 
-| Poor Layout  | 0  | No separation between methods  
+| Poor Layout  | 0.5  | No separation between methods  
 | Poor Structure  | 0  | No separation of UI  
 | Code Not Working  | 0  | Code works fully  
 ## Comments
