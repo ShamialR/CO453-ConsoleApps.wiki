@@ -45,3 +45,15 @@ Excellent, with good testing and your methods are separated.
 | Code Not Working  | 0  | Code works fully  
 ## Comments
 Excellent, with good testing but your use case diagram does not match your code.
+
+# Task 5.5 Traffic Count (4.5)
+| Reason| Deductions| Comment |
+|---|:-:|---
+| Documentation  |  0.5 | poor use case diagram 
+| Block Comments  |  0 | Good commenting 
+| Poor Names  | 0  |   Good Naming 
+| Poor Layout  | 0  | Good  
+| Poor Structure  | 0  | Good  
+| Code Not Working  | 0  | Code works fully  
+## Comments
+Excellent, with good testing but your use case diagram does not match your code, you only needed two use cases GetCounts() and ShowData() both connected to the user.
