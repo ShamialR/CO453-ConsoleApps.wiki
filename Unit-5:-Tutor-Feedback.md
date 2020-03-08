@@ -1,12 +1,15 @@
-# Task 5.1 & 5.3 Tournament Scores (5.0)
-| Reason| Deductions| Mark| Comment |
-|---|:-:|:-:|:-:
-| Documentation  |  0 |  5.0 | Good |
-| Block Comments  |  0 |  5.0 | Good commenting |
-| Poor Names  | 0  | 5.0   |  Excellent |
-| Poor Layout  | 0  | 5.0  | Excellent Layout  |
-| Poor Structure  | 0  | 5.0  | ok  |
-| Code Not Working  | 0  | 5.0  | Code works fully  |
+# Task 5.1 Tournament Scores (5.0)
+| Reason| Deductions| Comment |
+|---|:-:|---
+| Documentation  |  0 | Good 
+| Block Comments  |  0 | Good commenting 
+| Poor Names  | 0  |   Good Naming 
+| Poor Layout  | 0  | Good  
+| Poor Structure  | 0  | Good  
+| Code Not Working  | 0  | Code works fully  
+## Comments
+Excellent, with good testing and your methods are separated.
+
 # Task 5.2 Song Chart (5.0)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
