@@ -27,3 +27,14 @@ MAX_SCORE is a constant (12) and represents the maximum number of scores.  Howev
 It is good practice always to indicate public versus private classes, methods and attributes
 
 **Now Corrected**
+# Task 5.3 Tournament Scores (5.0)
+| Reason| Deductions| Comment |
+|---|:-:|---
+| Documentation  |  0 | Good 
+| Block Comments  |  0 | Good commenting 
+| Poor Names  | 0  |   Good Naming 
+| Poor Layout  | 0  | Good  
+| Poor Structure  | 0  | Good  
+| Code Not Working  | 0  | Code works fully  
+## Comments
+Excellent, with good testing and your methods are separated.
