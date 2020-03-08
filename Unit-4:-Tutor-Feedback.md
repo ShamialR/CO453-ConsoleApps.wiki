@@ -4,9 +4,11 @@
 | Documentation  |  0 | Good 
 | Block Comments  |  0 | Good commenting 
 | Poor Names  | 0  |   Good Naming 
-| Poor Layout  | 0  | Excellent Layout  
+| Poor Layout  | 0  | No separation between methods  
 | Poor Structure  | 0  | No separation of UI  
 | Code Not Working  | 0  | Code works fully  
+## Comments
+Almost perfect, but there is no separation between methods.
 
 # Task 4.2 Book (5.0)
 | Reason| Deductions| Mark| Comment |
