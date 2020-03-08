@@ -39,11 +39,11 @@ Your use case diagram does not match your code.  Use case names should usually b
 # Task 4.4 BMI Calculator (4.5)
 | Reason| Deductions| Comment |
 |---|:-:|:-:
-| Documentation  |  -0.5 |  Missing use case and Testing incomplete|
+| Documentation  |  0.5 |  poor use case and Testing incomplete |
 | Block Comments  |  0 | Good commenting |
 | Poor Names  | 0  |  Good Naming |
-| Poor Layout  | 0  |  Excellent Layout  |
-| Poor Structure  | 0  | No separation of UI  |
+| Poor Layout  | 0  |  Good Layout  |
+| Poor Structure  | 0  | Good  |
 | Code Not Working  | 0  |  Code works fully  |
 
 # General Comments
