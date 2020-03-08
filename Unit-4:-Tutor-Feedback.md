@@ -1,4 +1,4 @@
-# Task 4.1 Distance Converter (4.4)
+# Task 4.1 Distance Converter (4.5)
 | Reason| Deductions| Comment |
 |---|:-:|---
 | Documentation  |  0 | Good 
@@ -22,15 +22,16 @@ Almost perfect, but there is no separation between methods.
 ## Comments
 Almost perfect, but there is no separation between methods.
 
-# Task 4.3 Book Constructor (5.0)
-| Reason| Deductions| Mark| Comment |
-|---|:-:|:-:|:-:
-| Documentation  |  0 |  5.0 | Good |
-| Block Comments  |  0 |  5.0 | Good commenting |
-| Poor Names  | 0  | 5.0   |  Good Naming |
-| Poor Layout  | 0  | 5.0  | Excellent Layout  |
-| Poor Structure  | 0  | 5.0  | No separation of UI  |
-| Code Not Working  | 0  | 5.0  | Code works fully  |
+# Task 4.3 Book Constructor (4.0)
+|---|:-:|---
+| Documentation  |  0.5 | Poor use case diagram 
+| Block Comments  |  0 | Good commenting 
+| Poor Names  | 0  |   Good Naming 
+| Poor Layout  | 0.5  | No separation between methods  
+| Poor Structure  | 0  | Good  
+| Code Not Working  | 0  | Code works fully  
+## Comments
+Your use case diagram does not match your code.  Use case names should usually be two words, the first word is a verb.  They should match your method names
 
 # Task 4.4 BMI Calculator (4.5)
 | Reason| Deductions| Comment |
