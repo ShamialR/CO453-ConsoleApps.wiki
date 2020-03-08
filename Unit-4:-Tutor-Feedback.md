@@ -19,17 +19,20 @@ Almost perfect, but there is no separation between methods.
 | Poor Layout  | 0.5  | No separation between methods  
 | Poor Structure  | 0  | Good  
 | Code Not Working  | 0  | Code works fully  
+
 ## Comments
 Almost perfect, but there is no separation between methods.
 
-# Task 4.3 Book Constructor (4.0)
+# Task 4.3 Book (4.0)
+| Reason| Deductions| Comment |
 |---|:-:|---
-| Documentation  |  0.5 | Poor use case diagram 
+| Documentation  |  0 | Poor use case diagram 
 | Block Comments  |  0 | Good commenting 
 | Poor Names  | 0  |   Good Naming 
 | Poor Layout  | 0.5  | No separation between methods  
 | Poor Structure  | 0  | Good  
-| Code Not Working  | 0  | Code works fully  
+| Code Not Working  | 0  | Code works fully 
+
 ## Comments
 Your use case diagram does not match your code.  Use case names should usually be two words, the first word is a verb.  They should match your method names
 
